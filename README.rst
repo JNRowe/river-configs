@@ -24,6 +24,10 @@ July as my main environment, and it has been great!  There are a few changes I
 need to merge back in to this *public* repository, and a few things I need to
 flesh out so that they’ll make sense when I come back to them.
 
+*Update from 2026-12-12*: Just over two and half years in now, and things are
+still great.  I’m planning to move from ``river-classic`` to ``river`` over the
+coming winter break, we’ll see how that goes.
+
 .. Commented section of hope
 
     Contributors
