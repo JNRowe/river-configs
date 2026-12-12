@@ -28,7 +28,7 @@ jobs:
             build:
               - .github/workflows/spelling.yml
               - conf.py
-              - requirements.txt
+              - pyproject.toml
               - "**.rst"
 
   build:

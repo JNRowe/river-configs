@@ -28,8 +28,7 @@ jobs:
             lint:
               - .github/workflows/rstlint.yml
               - conf.py
-              - requirements.txt
-              - requirements-lint.txt
+              - pyproject.toml
               - "**.rst"
 
   lint:

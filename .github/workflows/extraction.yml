@@ -28,7 +28,7 @@ jobs:
             test:
               - .github/workflows/extraction.yml
               - sections/rst2zsh/*.rst
-              - requirements.txt
+              - pyproject.toml
               - rst2zsh.rst
 
   test_extraction:
